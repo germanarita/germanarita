@@ -1,6 +1,6 @@
 <h1>Hi, I'm German! </h1>
 
-<h2>👨‍💻 Cybersecurity Projects:</h2>
+<h2>👨‍💻 Cloud Engineer Projects:</h2>
 
 - <b>Active Directory Home Lab via VMWare</b>
   - [Active Directory Home Lab](https://github.com/germanarita/Active-Directory-Home-Lab)
